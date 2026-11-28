@@ -117,7 +117,7 @@ Integrei a equipe de **futsal do Colégio Santo Antônio de 2020 a 2025**, dispu
 
 <div align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ear2ooejwizlhlrvhnkeuqfviy&cover_image=true&theme=default&show_offline=false&background_color=0A0A0A&interchange=false" alt="Spotify Currently Playing">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ear2ooejwizlhlrvhnkeuqfviy&cover_image=true&theme=default&show_offline=true&background_color=0A0A0A&interchange=false" alt="Spotify Currently Playing">
   </a>
   <br><br>
 
