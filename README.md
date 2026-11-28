@@ -30,7 +30,7 @@
 
 ## ⭐ Sobre mim
 
-Olá! 👋 Sou o **Gustavo**, tenho 18 anos, moro em **Belo Horizonte/MG** e atuo como **Desenvolvedor Full Stack**. Sou aluno do 2º período de **Engenharia de Software** na [PUC Minas](https://www.pucminas.br/) e uso este GitHub para registrar meus estudos, projetos e minha evolução no desenvolvimento de software.
+Olá! 👋 Sou o **Gustavo**, tenho 19 anos, moro em **Belo Horizonte/MG** e atuo como **Desenvolvedor Full Stack**. Sou aluno do 2º período de **Engenharia de Software** na [PUC Minas](https://www.pucminas.br/) e uso este GitHub para registrar meus estudos, projetos e minha evolução no desenvolvimento de software.
 
 Sou apaixonado pelo ecossistema **Java**, especialmente o **Spring Boot** no back-end, e também tenho sólida base em **Python** e em front-end (**HTML, CSS e JavaScript**).
 
