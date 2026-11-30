@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://gustavoryan.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=Java+%2B+Spring+Boot+no+back-end;Engenharia+de+Software+%40+PUC+Minas;Transformando+ideias+em+solu%C3%A7%C3%B5es+digitais;Vamos+conversar%3F" alt="Typing SVG"/></a>
+  <a href="https://gustavoryan.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=Java+%2B+Spring+Boot+no+back-end;Engenharia+de+Software+%40+PUC+Minas;Transformando+ideias+em+solu%C3%A7%C3%B5es+digitais;Vamos+conversar%3F" alt="Typing SVG" /></a>
 </div>
 
 <br>
